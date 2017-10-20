@@ -5,4 +5,4 @@
 _**example:      commandName --help**_
  > **cal --help** 
 
-_Alright then, here, you can see many options available to do with this commands._
+_Alright then, here, you can see so many options available to do with this commands._
