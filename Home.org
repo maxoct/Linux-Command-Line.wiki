@@ -1,0 +1,51 @@
+* Welcome to the Linux-Command-Line wiki!
+
+*mkdir* = make directory, it creates a new directory in Linux.                                               
+#+BEGIN_QUOTE
+*mkdir new folder*
+#+END_QUOTE
+*pwd* = print working directory, it prints the current location.
+#+BEGIN_QUOTE
+*pwd*
+#+END_QUOTE
+*rmdir* = remove directory, it deletes directory (new folder).
+#+BEGIN_QUOTE
+*rmdir new folder*
+#+END_QUOTE 
+/this command is suitable for empty folder only!/
+
+*rm -rf* = to remove directory which contains data (r= recursive f= forcefully).
+#+BEGIN_QUOTE
+*rm -rf -new folder*
+#+END_QUOTE
+ /new folder = yourFolderName/
+
+*touch* = it basically creates a blank file in Linux.
+#+BEGIN_QUOTE
+*touch sample file*
+#+END_QUOTE
+/it creates a blank file named "sample file" in your current location./
+
+*ls* = list, it shows all files and folders in the current location in Linux
+#+BEGIN_QUOTE
+*ls -a*
+#+END_QUOTE
+/it shows all files and folders including hidden files and folders in a current location./
+ #+BEGIN_QUOTE
+*ls -l*
+#+END_QUOTE
+/it shows Files and Folders list with their composition time./
+
+*date* = it shows current day, date and time in Linux.
+#+BEGIN_QUOTE
+*date*
+#+END_QUOTE
+
+*cal* = it shows the calendar.
+#+BEGIN_QUOTE
+*cal*
+#+END_QUOTE
+
+ 
+
+
